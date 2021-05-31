@@ -1,1 +1,1 @@
-## Sensors Manager API Documentation
+## Sensors Manager
