@@ -1,7 +1,7 @@
 ## Sensors Manager
 
-- GET **/sensors**, Returns the list of sensors
-- GET **/sensors/<id>**, Returns a specific sensor by its id
-- POST **/sensors/create-sensor**, Adds a new sensor
-- DELETE **/sensors/<id>/delete**, Deletes a specific sensor
-- PUT **/sensors/<id>/update**, Updates a specific sensor
+- **GET /sensors** - Returns the list of sensors
+- **GET /sensors/<id>** - Returns a specific sensor by its id
+- **POST /sensors/create-sensor** - Adds a new sensor
+- **DELETE /sensors/<id>/delete** - Deletes a specific sensor
+- **PUT /sensors/<id>/update** - Updates a specific sensor
